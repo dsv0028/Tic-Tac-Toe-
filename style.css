@@ -1,0 +1,96 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  color: #2d3436;
+}
+
+#status {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #fff;
+  font-weight: bold;
+  background: #0984e3;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.grid {
+  display: inline-block;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.row {
+  display: flex;
+}
+
+.col {
+  height: 90px;
+  width: 90px;
+  border: 2px solid #2d3436;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
+  border-radius: 12px;
+  margin: 4px;
+  user-select: none;
+  background: #dfe6e9;
+}
+
+.col:hover {
+  background: #ffeaa7;
+  transform: scale(1.05);
+}
+
+.col.taken {
+  cursor: not-allowed;
+}
+
+.winner {
+  background: #00b894 !important;
+  color: white;
+}
+
+.draw {
+  background: #fdcb6e;
+  color: black;
+}
+
+.restart-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background: #6c5ce7;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.restart-btn:hover {
+  background: #341f97;
+}
